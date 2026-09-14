@@ -160,7 +160,7 @@
 			&pa3_therm_default>;
 
 	pm8350_msm_therm {
-		reg = <PM8350_ADC7_AMUX_THM1_100K_PU>;
+		reg = <PM8350_ADC7_AMUX_THM1_100K_PU(1)>;
 		label = "pm8350_msm_therm";
 		qcom,ratiometric;
 		qcom,hw-settle-time = <200>;
@@ -168,7 +168,7 @@
 	};
 
 	pm8350_cam_flash_therm {
-		reg = <PM8350_ADC7_AMUX_THM2_100K_PU>;
+		reg = <PM8350_ADC7_AMUX_THM2_100K_PU(1)>;
 		label = "pm8350_cam_flash_therm";
 		qcom,ratiometric;
 		qcom,hw-settle-time = <200>;
@@ -176,7 +176,7 @@
 	};
 
 	pm8350_hot_pocket_therm {
-		reg = <PM8350_ADC7_AMUX_THM3_100K_PU>;
+		reg = <PM8350_ADC7_AMUX_THM3_100K_PU(1)>;
 		label = "pm8350_hot_pocket_therm";
 		qcom,ratiometric;
 		qcom,hw-settle-time = <200>;
@@ -184,7 +184,7 @@
 	};
 
 	pm8350_wide_rfc_therm {
-		reg = <PM8350_ADC7_AMUX_THM4_100K_PU>;
+		reg = <PM8350_ADC7_AMUX_THM4_100K_PU(1)>;
 		label = "pm8350_wide_rfc_therm";
 		qcom,ratiometric;
 		qcom,hw-settle-time = <200>;
@@ -192,7 +192,7 @@
 	};
 
 	pm8350_wls_therm {
-		reg = <PM8350_ADC7_AMUX_THM5_100K_PU>;
+		reg = <PM8350_ADC7_AMUX_THM5_100K_PU(1)>;
 		label = "pm8350_wls_therm";
 		qcom,ratiometric;
 		qcom,hw-settle-time = <200>;
@@ -200,7 +200,7 @@
 	};
 
 	pm8350_cp_therm {
-		reg = <PM8350_ADC7_GPIO1_100K_PU>;
+		reg = <PM8350_ADC7_GPIO1_100K_PU(1)>;
 		label = "pm8350_cp_therm";
 		qcom,ratiometric;
 		qcom,hw-settle-time = <200>;
@@ -208,7 +208,7 @@
 	};
 
 	pm8350_wcn_therm {
-		reg = <PM8350_ADC7_GPIO2_100K_PU>;
+		reg = <PM8350_ADC7_GPIO2_100K_PU(1)>;
 		label = "pm8350_wcn_therm";
 		qcom,ratiometric;
 		qcom,hw-settle-time = <200>;
@@ -216,7 +216,7 @@
 	};
 
 	pm8350_pa4_therm {
-		reg = <PM8350_ADC7_GPIO4_100K_PU>;
+		reg = <PM8350_ADC7_GPIO4_100K_PU(1)>;
 		label = "pm8350_pa4_therm";
 		qcom,ratiometric;
 		qcom,hw-settle-time = <200>;
@@ -363,7 +363,7 @@
 };
 
 &pm8350_tz {
-	io-channels = <&pmk8350_vadc PM8350_ADC7_DIE_TEMP>;
+	io-channels = <&pmk8350_vadc PM8350_ADC7_DIE_TEMP(1)>;
 	io-channel-names = "thermal";
 };
 
@@ -383,41 +383,41 @@
 };
 
 &pmk8350_adc_tm {
-	io-channels = <&pmk8350_vadc PM8350_ADC7_AMUX_THM1_100K_PU>,
-			<&pmk8350_vadc PM8350_ADC7_AMUX_THM2_100K_PU>,
-			<&pmk8350_vadc PM8350_ADC7_AMUX_THM3_100K_PU>,
-			<&pmk8350_vadc PM8350_ADC7_AMUX_THM4_100K_PU>,
-			<&pmk8350_vadc PM8350_ADC7_AMUX_THM5_100K_PU>,
+	io-channels = <&pmk8350_vadc PM8350_ADC7_AMUX_THM1_100K_PU(1)>,
+			<&pmk8350_vadc PM8350_ADC7_AMUX_THM2_100K_PU(1)>,
+			<&pmk8350_vadc PM8350_ADC7_AMUX_THM3_100K_PU(1)>,
+			<&pmk8350_vadc PM8350_ADC7_AMUX_THM4_100K_PU(1)>,
+			<&pmk8350_vadc PM8350_ADC7_AMUX_THM5_100K_PU(1)>,
 			<&pmk8350_vadc PM8350B_ADC7_AMUX_THM4_100K_PU>,
 			<&pmk8350_vadc PM8350B_ADC7_GPIO2_100K_PU>,
 			<&pmk8350_vadc PMK8350_ADC7_AMUX_THM1_100K_PU>;
 
 	pm8350_msm_therm {
-		reg = <PM8350_ADC7_AMUX_THM1_100K_PU>;
+		reg = <PM8350_ADC7_AMUX_THM1_100K_PU(1)>;
 		qcom,ratiometric;
 		qcom,hw-settle-time = <200>;
 	};
 
 	pm8350_cam_flash_therm {
-		reg = <PM8350_ADC7_AMUX_THM2_100K_PU>;
+		reg = <PM8350_ADC7_AMUX_THM2_100K_PU(1)>;
 		qcom,ratiometric;
 		qcom,hw-settle-time = <200>;
 	};
 
 	pm8350_hot_pocket_therm {
-		reg = <PM8350_ADC7_AMUX_THM3_100K_PU>;
+		reg = <PM8350_ADC7_AMUX_THM3_100K_PU(1)>;
 		qcom,ratiometric;
 		qcom,hw-settle-time = <200>;
 	};
 
 	pm8350_wide_rfc_therm {
-		reg = <PM8350_ADC7_AMUX_THM4_100K_PU>;
+		reg = <PM8350_ADC7_AMUX_THM4_100K_PU(1)>;
 		qcom,ratiometric;
 		qcom,hw-settle-time = <200>;
 	};
 
 	pm8350_wls_therm {
-		reg = <PM8350_ADC7_AMUX_THM5_100K_PU>;
+		reg = <PM8350_ADC7_AMUX_THM5_100K_PU(1)>;
 		qcom,ratiometric;
 		qcom,hw-settle-time = <200>;
 	};
@@ -449,9 +449,9 @@
 			#thermal-sensor-cells = <1>;
 			#address-cells = <1>;
 			#size-cells = <0>;
-			io-channels = <&pmk8350_vadc PM8350_ADC7_GPIO1_100K_PU>,
-					<&pmk8350_vadc PM8350_ADC7_GPIO2_100K_PU>,
-					<&pmk8350_vadc PM8350_ADC7_GPIO4_100K_PU>,
+			io-channels = <&pmk8350_vadc PM8350_ADC7_GPIO1_100K_PU(1)>,
+					<&pmk8350_vadc PM8350_ADC7_GPIO2_100K_PU(1)>,
+					<&pmk8350_vadc PM8350_ADC7_GPIO4_100K_PU(1)>,
 					<&pmk8350_vadc PM8350B_ADC7_AMUX_THM1_100K_PU>,
 					<&pmk8350_vadc PM8350B_ADC7_GPIO3_100K_PU>,
 					<&pmk8350_vadc PM8350B_ADC7_GPIO4_100K_PU>,
@@ -460,19 +460,19 @@
 					<&pmk8350_vadc PMR735A_ADC7_GPIO3_100K_PU>;
 
 			pm8350_cp_therm {
-				reg = <PM8350_ADC7_GPIO1_100K_PU>;
+				reg = <PM8350_ADC7_GPIO1_100K_PU(1)>;
 				qcom,ratiometric;
 				qcom,hw-settle-time = <200>;
 			};
 
 			pm8350_wcn_therm {
-				reg = <PM8350_ADC7_GPIO2_100K_PU>;
+				reg = <PM8350_ADC7_GPIO2_100K_PU(1)>;
 				qcom,ratiometric;
 				qcom,hw-settle-time = <200>;
 			};
 
 			pm8350_pa4_therm {
-				reg = <PM8350_ADC7_GPIO4_100K_PU>;
+				reg = <PM8350_ADC7_GPIO4_100K_PU(1)>;
 				qcom,ratiometric;
 				qcom,hw-settle-time = <200>;
 			};
@@ -520,7 +520,7 @@
 	skin-msm-therm {
 		polling-delay-passive = <0>;
 		polling-delay = <0>;
-		thermal-sensors = <&pmk8350_adc_tm PM8350_ADC7_AMUX_THM1_100K_PU>;
+		thermal-sensors = <&pmk8350_adc_tm PM8350_ADC7_AMUX_THM1_100K_PU(1)>;
 		trips {
 			active-config0 {
 				temperature = <125000>;
@@ -539,7 +539,7 @@
 	camera-therm {
 		polling-delay-passive = <0>;
 		polling-delay = <0>;
-		thermal-sensors = <&pmk8350_adc_tm PM8350_ADC7_AMUX_THM2_100K_PU>;
+		thermal-sensors = <&pmk8350_adc_tm PM8350_ADC7_AMUX_THM2_100K_PU(1)>;
 		trips {
 			active-config0 {
 				temperature = <125000>;
@@ -558,7 +558,7 @@
 	hot-pock-therm {
 		polling-delay-passive = <0>;
 		polling-delay = <0>;
-		thermal-sensors = <&pmk8350_adc_tm PM8350_ADC7_AMUX_THM3_100K_PU>;
+		thermal-sensors = <&pmk8350_adc_tm PM8350_ADC7_AMUX_THM3_100K_PU(1)>;
 		trips {
 			active-config0 {
 				temperature = <125000>;
@@ -577,7 +577,7 @@
 	rear-cam-therm {
 		polling-delay-passive = <0>;
 		polling-delay = <0>;
-		thermal-sensors = <&pmk8350_adc_tm PM8350_ADC7_AMUX_THM4_100K_PU>;
+		thermal-sensors = <&pmk8350_adc_tm PM8350_ADC7_AMUX_THM4_100K_PU(1)>;
 		trips {
 			active-config0 {
 				temperature = <125000>;
@@ -596,7 +596,7 @@
 	wls-therm {
 		polling-delay-passive = <0>;
 		polling-delay = <0>;
-		thermal-sensors = <&pmk8350_adc_tm PM8350_ADC7_AMUX_THM5_100K_PU>;
+		thermal-sensors = <&pmk8350_adc_tm PM8350_ADC7_AMUX_THM5_100K_PU(1)>;
 		trips {
 			active-config0 {
 				temperature = <125000>;
@@ -615,19 +615,19 @@
 	cp-therm {
 		polling-delay-passive = <0>;
 		polling-delay = <0>;
-		thermal-sensors = <&pmk8350_adc_tm_iio PM8350_ADC7_GPIO1_100K_PU>;
+		thermal-sensors = <&pmk8350_adc_tm_iio PM8350_ADC7_GPIO1_100K_PU(1)>;
 	};
 
 	wcn-therm {
 		polling-delay-passive = <0>;
 		polling-delay = <0>;
-		thermal-sensors = <&pmk8350_adc_tm_iio PM8350_ADC7_GPIO2_100K_PU>;
+		thermal-sensors = <&pmk8350_adc_tm_iio PM8350_ADC7_GPIO2_100K_PU(1)>;
 	};
 
 	pa4-therm {
 		polling-delay-passive = <0>;
 		polling-delay = <0>;
-		thermal-sensors = <&pmk8350_adc_tm_iio PM8350_ADC7_GPIO4_100K_PU>;
+		thermal-sensors = <&pmk8350_adc_tm_iio PM8350_ADC7_GPIO4_100K_PU(1)>;
 	};
 
 	batt-therm {

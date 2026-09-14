@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Copyright (c) 2024 Qualcomm Innovation Center, Inc. All rights reserved.
+ */
+
 #include <dt-bindings/interrupt-controller/irq.h>
 #include <dt-bindings/spmi/spmi.h>
 #include <dt-bindings/input/qcom,hv-haptics.h>
@@ -175,7 +180,7 @@
 		};
 
 		pm8350b_amoled: qcom,amoled {
-			compatible = "qcom,qpnp-amoled-regulator";
+			compatible = "qcom,amoled-regulator";
 			#address-cells = <1>;
 			#size-cells = <0>;
 
