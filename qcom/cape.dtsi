@@ -2714,8 +2714,13 @@
 
 	cache-controller@19200000 {
 		compatible = "qcom,cape-llcc", "qcom,llcc-v21";
-		reg = <0x19200000 0x580000> , <0x19a00000 0x80000>;
-		reg-names = "llcc_base", "llcc_broadcast_base";
+		/* One region per bank, in the order 5.10's llcc_offsets_v21
+		 * addressed them within its single 0x580000 window. */
+		reg = <0x19200000 0x80000>, <0x19600000 0x80000>,
+			<0x19300000 0x80000>, <0x19700000 0x80000>,
+			<0x19a00000 0x80000>;
+		reg-names = "llcc0_base", "llcc1_base", "llcc2_base",
+			"llcc3_base", "llcc_broadcast_or_base";
 		interrupts = <GIC_SPI 266 IRQ_TYPE_LEVEL_HIGH>;
 		cap-based-alloc-and-pwr-collapse;
 
