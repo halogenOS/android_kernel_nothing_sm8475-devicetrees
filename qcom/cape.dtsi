@@ -1860,6 +1860,7 @@
 		      <0x1d88000 0x11000>;
 		reg-names = "ufs_mem", "ice";
 		qcom,ice-use-hwkm;
+		qcom,ice-hwkm-tme-tpkey;
 		interrupts = <GIC_SPI 265 IRQ_TYPE_LEVEL_HIGH>;
 		phys = <&ufsphy_mem>;
 		phy-names = "ufsphy";
