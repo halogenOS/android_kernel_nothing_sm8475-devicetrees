@@ -489,3 +489,16 @@
 &S1C {
 	regulator-min-microvolt = <1900000>;
 };
+
+/*
+ * The QCA6490 needs its 2.2 V input for as long as either WLAN or BT may
+ * come up, and neither cnss2 nor btpower votes for it on their own.
+ */
+&S3E {
+	regulator-min-microvolt = <2200000>;
+	regulator-max-microvolt = <2200000>;
+	qcom,init-voltage = <2200000>;
+	regulator-allow-set-load;
+	regulator-system-load = <50000>;
+	regulator-always-on;
+};
