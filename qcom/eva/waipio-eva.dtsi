@@ -8,6 +8,13 @@
 		/* LLCC Cache */
 		cache-slice-names = "cvp";
 
+		/* Buses, named after the cvp_bus_* labels for of_icc_get() */
+		interconnect-names = "cvp-cnoc", "cvp-ddr";
+		interconnects = <&gem_noc MASTER_APPSS_PROC
+					&config_noc SLAVE_VENUS_CFG>,
+				<&mmss_noc MASTER_VIDEO_PROC
+					&mc_virt SLAVE_EBI1>;
+
 		/* Supply */
 		cvp-supply = <&video_cc_mvs1c_gdsc>;
 		cvp-core-supply = <&video_cc_mvs1_gdsc>;
