@@ -2309,7 +2309,7 @@
 			0x17840060 0x17850060 0x17860060 0x17870060>;
 	};
 
-	apps_rsc: rsc@17a00000 {
+	apps_rsc: apps_rsc_drv2: rsc@17a00000 {
 		label = "apps_rsc";
 		compatible = "qcom,rpmh-rsc";
 		reg = <0x17a00000 0x10000>,
