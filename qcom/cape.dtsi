@@ -442,24 +442,18 @@
 			size = <0x0 0x400000>;
 	};
 
-	/* TEMPORARY -- 6.6 bringup debugging. Remove together with
-	 * BOARD_KERNEL_CMDLINE in device/nothing/Pong/BoardConfig.mk once 6.6 boots.
-	 *
-	 * This is deliberately the exact shape that last produced a readable log
-	 * (847 lines, 21 Sep). Adding no-map on top of it, and dropping the matching
-	 * cmdline parameters, were both tried afterwards and left pstore empty.
-	 *
-	 * 0x85200000..0x85600000 is the gap between cdsp_secure_heap_region (ends at
-	 * 0x85200000) and adsp_region (0x85700000). Sizes mirror the cmdline.
-	 */
 	ramoops_mem: ramoops_region {
 		compatible = "ramoops";
-		reg = <0x0 0x85200000 0x0 0x400000>;
-		console-size = <0x200000>;
-		pmsg-size = <0x40000>;
-		record-size = <0x40000>;
-		ecc-size = <16>;
+		alloc-ranges = <0x0 0x00000000 0xffffffff 0xffffffff>;
+		size = <0x0 0x200000>;
+		pmsg-size = <0x200000>;
 		mem-type = <2>;
+	};
+};
+
+&reserved_memory {
+	ramoops_mem {
+		/delete-property/ alloc-ranges;
 	};
 };
 
