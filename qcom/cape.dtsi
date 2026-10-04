@@ -1457,6 +1457,7 @@
 		reg = <0xc320000 0x0400>;
 		mboxes = <&qmp_aop 0>;
 		mbox-names = "aop";
+		qcom,qmp = <&aoss_qmp>;
 	};
 
 	rimps: qcom,rimps@17400000 {
