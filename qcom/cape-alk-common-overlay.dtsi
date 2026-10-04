@@ -27,3 +27,12 @@
 	console-size = <0x200000>;
 	pmsg-size = <0x200000>;
 };
+
+/*
+ * The debug console never probes on 6.6, and as an unbound consumer it holds
+ * back the sync_state of gcc and the interconnects, which keeps their boot
+ * votes and with them CX up through system sleep.
+ */
+&qupv3_se7_2uart {
+	status = "disabled";
+};
