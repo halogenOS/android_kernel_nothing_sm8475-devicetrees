@@ -561,6 +561,7 @@
 		qcom,bt-sw-ctrl-gpio = <&tlmm 82 0>; /* SW_CTRL */
 		qcom,xo-clk-gpio = <&tlmm 204 0>; /* XO */
 		mboxes = <&qmp_aop 0>;
+		qcom,qmp = <&aoss_qmp>;
 		qcom,vreg_ipa="s3e";
 
 		qcom,bt-vdd-io-supply = <&S10B>;  /* IO */
