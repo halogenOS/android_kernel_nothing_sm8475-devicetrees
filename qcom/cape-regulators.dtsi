@@ -808,7 +808,7 @@
 		};
 	};
 
-	rpmh-regulator-ldof1 {
+	ldof1: rpmh-regulator-ldof1 {
 		compatible = "qcom,rpmh-vrm-regulator";
 		qcom,resource-name = "ldof1";
 		qcom,regulator-type = "pmic5-ldo";
@@ -827,7 +827,7 @@
 		};
 	};
 
-	rpmh-regulator-ldof2 {
+	ldof2: rpmh-regulator-ldof2 {
 		compatible = "qcom,rpmh-vrm-regulator";
 		qcom,resource-name = "ldof2";
 		qcom,regulator-type = "pmic5-ldo";
@@ -846,7 +846,7 @@
 		};
 	};
 
-	rpmh-regulator-ldof4 {
+	ldof4: rpmh-regulator-ldof4 {
 		compatible = "qcom,rpmh-vrm-regulator";
 		qcom,resource-name = "ldof4";
 		qcom,regulator-type = "pmic5-ldo";
@@ -865,7 +865,7 @@
 		};
 	};
 
-	rpmh-regulator-ldof5 {
+	ldof5: rpmh-regulator-ldof5 {
 		compatible = "qcom,rpmh-vrm-regulator";
 		qcom,resource-name = "ldof5";
 		qcom,regulator-type = "pmic5-ldo";
@@ -884,7 +884,7 @@
 		};
 	};
 
-	rpmh-regulator-ldof6 {
+	ldof6: rpmh-regulator-ldof6 {
 		compatible = "qcom,rpmh-vrm-regulator";
 		qcom,resource-name = "ldof6";
 		qcom,regulator-type = "pmic5-ldo";

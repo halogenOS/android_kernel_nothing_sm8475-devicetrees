@@ -36,3 +36,33 @@
 &qupv3_se7_2uart {
 	status = "disabled";
 };
+
+/*
+ * Pong has no PMR735B. Its PMIC node fails every SPMI transaction and RPMh
+ * knows no resources for its regulators.
+ */
+&spmi_bus {
+	qcom,pmr735b@5 {
+		status = "disabled";
+	};
+};
+
+&ldof1 {
+	status = "disabled";
+};
+
+&ldof2 {
+	status = "disabled";
+};
+
+&ldof4 {
+	status = "disabled";
+};
+
+&ldof5 {
+	status = "disabled";
+};
+
+&ldof6 {
+	status = "disabled";
+};
