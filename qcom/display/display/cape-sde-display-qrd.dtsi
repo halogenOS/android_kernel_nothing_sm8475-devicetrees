@@ -104,6 +104,7 @@
 	qcom,mdss-dsi-bl-max-level = <4080>;
 	qcom,mdss-dsi-bl-hbm-level = <4080>;
 	qcom,mdss-brightness-max-level = <4080>;
+	qcom,mdss-brightness-default-level = <1632>;
 	qcom,mdss-dsi-bl-inverted-dbv;
 	qcom,platform-reset-gpio = <&tlmm 0 0>;
 };
@@ -114,6 +115,7 @@
 	qcom,mdss-dsi-bl-min-level = <10>;
 	qcom,mdss-dsi-bl-max-level = <4095>;
 	qcom,mdss-brightness-max-level = <4095>;
+	qcom,mdss-brightness-default-level = <1638>;
 	qcom,mdss-dsi-bl-inverted-dbv;
 	qcom,platform-reset-gpio = <&tlmm 0 0>;
 };
