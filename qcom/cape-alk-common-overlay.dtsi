@@ -66,3 +66,11 @@
 &ldof6 {
 	status = "disabled";
 };
+
+/*
+ * The SuperSpeed redriver of the reference design is not fitted on Pong and
+ * never answers on I2C; USB runs without it once the node is unavailable.
+ */
+&redriver {
+	status = "disabled";
+};
